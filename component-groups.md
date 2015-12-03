@@ -18,4 +18,5 @@ Group 4 elements is defined as followed
 
 > \<type\>\<inst_number> \<nodeD\> \<nodeG\> \<nodeS\> \<value\>
 or 
+
 > \<type\>\<inst_number\> \<nodeC\> \<nodeB\> \<nodeE\> \<value\>
