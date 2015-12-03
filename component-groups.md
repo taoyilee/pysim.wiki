@@ -6,7 +6,7 @@ Group 2 elements is defined as followed
 <type><inst_number> <node+> <node-> <value>
 # Group 3
 Group 3 elements is defined as followed
-<type><inst_number> <node+> <node-> (<value>)
+\<type\><inst_number> <node+> <node-> (<value>)
 # Group 4
 Group 4 elements is defined as followed
 > <type><inst_number> <nodeD> <nodeG> <nodeS> <value>
